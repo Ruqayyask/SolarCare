@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Specialization__c</fullName>
+    <description>Identifies the technician&apos;s technical specialization to support appropriate assignment of installation and maintenance tasks.</description>
+    <inlineHelpText>Specifies the technician&apos;s area of expertise in solar installation, electrical work, inverter maintenance, inspection, or general maintenance.</inlineHelpText>
+    <label>Specialization</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Solar Panel Installation</fullName>
+                <default>false</default>
+                <label>Solar Panel Installation</label>
+            </value>
+            <value>
+                <fullName>Electrical Wiring</fullName>
+                <default>false</default>
+                <label>Electrical Wiring</label>
+            </value>
+            <value>
+                <fullName>Inverter Maintenance</fullName>
+                <default>false</default>
+                <label>Inverter Maintenance</label>
+            </value>
+            <value>
+                <fullName>Solar System Inspection</fullName>
+                <default>false</default>
+                <label>Solar System Inspection</label>
+            </value>
+            <value>
+                <fullName>General Maintenance</fullName>
+                <default>false</default>
+                <label>General Maintenance</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

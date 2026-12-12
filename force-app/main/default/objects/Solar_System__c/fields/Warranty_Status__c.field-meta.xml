@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Warranty_Status__c</fullName>
+    <description>Determines whether a solar system warranty is currently valid or has expired based on its warranty date</description>
+    <externalId>false</externalId>
+    <formula>IF(
+    ISBLANK(Warranty_Expiry_Date__c),
+    &quot;Not Specified&quot;,
+    IF(
+        Warranty_Expiry_Date__c &gt;= TODAY(),
+        &quot;Under Warranty&quot;,
+        &quot;Expired&quot;
+    )
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>Displays whether the solar system is currently under warranty, expired, or has no warranty expiry date specified.</inlineHelpText>
+    <label>Warranty Sttaus</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

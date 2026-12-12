@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>System_Capacity_kW__c</fullName>
+    <description>Stores the rated capacity of the solar installation in kilowatts for system monitoring and performance reporting.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Specifies the total power generation capacity of the installed solar system in kilowatts (kW).</inlineHelpText>
+    <label>System Capacity(kW)</label>
+    <precision>10</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

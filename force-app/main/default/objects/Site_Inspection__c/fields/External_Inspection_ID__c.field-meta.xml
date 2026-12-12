@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>External_Inspection_ID__c</fullName>
+    <caseSensitive>false</caseSensitive>
+    <description>Stores the external system identifier for a Site Inspection record.</description>
+    <externalId>true</externalId>
+    <inlineHelpText>A unique identifier used to match Site Inspection records during external data migration and upsert operations.</inlineHelpText>
+    <label>External Inspection ID</label>
+    <length>30</length>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>true</unique>
+</CustomField>

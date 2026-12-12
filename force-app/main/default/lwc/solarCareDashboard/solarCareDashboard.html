@@ -1,0 +1,43 @@
+<template>
+    <lightning-card title="SolarCare Dashboard" icon-name="standard:dashboard">
+        <template lwc:if={hasData}>
+            <div class="slds-grid slds-wrap slds-gutters slds-p-around_medium">
+
+                <div class="slds-col slds-size_1-of-2 slds-large-size_1-of-4">
+                    <div class="slds-box slds-theme_default">
+                        <p>Total Projects</p>
+                        <h2 class="slds-text-heading_large">{summary.totalProjects}</h2>
+                    </div>
+                </div>
+
+                <div class="slds-col slds-size_1-of-2 slds-large-size_1-of-4">
+                    <div class="slds-box slds-theme_default">
+                        <p>Planning</p>
+                        <h2 class="slds-text-heading_large">{summary.planningProjects}</h2>
+                    </div>
+                </div>
+
+                <div class="slds-col slds-size_1-of-2 slds-large-size_1-of-4">
+                    <div class="slds-box slds-theme_default">
+                        <p>In Progress</p>
+                        <h2 class="slds-text-heading_large">{summary.inProgressProjects}</h2>
+                    </div>
+                </div>
+
+                <div class="slds-col slds-size_1-of-2 slds-large-size_1-of-4">
+                    <div class="slds-box slds-theme_default">
+                        <p>Completed</p>
+                        <h2 class="slds-text-heading_large">{summary.completedProjects}</h2>
+                    </div>
+                </div>
+
+            </div>
+        </template>
+
+        <template lwc:if={error}>
+            <div class="slds-text-color_error slds-p-around_medium">
+                {error}
+            </div>
+        </template>
+    </lightning-card>
+</template>
